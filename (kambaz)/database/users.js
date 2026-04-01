@@ -1,0 +1,9 @@
+export default [
+  { _id: "123", username: "iron_man", password: "stark", firstName: "Tony", lastName: "Stark", email: "tony@stark.com", dob: "1970-05-29", role: "FACULTY", loginId: "001234561S", section: "S101", lastActivity: "2025-01-01", totalActivity: "10:21:32" },
+  { _id: "234", username: "thor_odinson", password: "thor", firstName: "Thor", lastName: "Odinson", email: "thor@asgard.com", dob: "1985-06-15", role: "STUDENT", loginId: "001234562S", section: "S101", lastActivity: "2025-01-02", totalActivity: "05:30:00" },
+  { _id: "345", username: "black_widow", password: "romanoff", firstName: "Natasha", lastName: "Romanoff", email: "natasha@shield.com", dob: "1984-11-22", role: "STUDENT", loginId: "001234563S", section: "S101", lastActivity: "2025-01-03", totalActivity: "08:45:00" },
+  { _id: "456", username: "captain_america", password: "rogers", firstName: "Steve", lastName: "Rogers", email: "steve@avengers.com", dob: "1918-07-04", role: "STUDENT", loginId: "001234564S", section: "S101", lastActivity: "2025-01-04", totalActivity: "12:00:00" },
+  { _id: "567", username: "bruce_banner", password: "hulk", firstName: "Bruce", lastName: "Banner", email: "bruce@avengers.com", dob: "1969-12-18", role: "STUDENT", loginId: "001234565S", section: "S101", lastActivity: "2025-01-05", totalActivity: "07:20:00" },
+  { _id: "789", username: "spider_man", password: "parker", firstName: "Peter", lastName: "Parker", email: "peter@dailybugle.com", dob: "2001-08-10", role: "STUDENT", loginId: "001234566S", section: "S102", lastActivity: "2025-01-06", totalActivity: "03:15:00" },
+  { _id: "890", username: "dr_strange", password: "strange", firstName: "Stephen", lastName: "Strange", email: "stephen@sanctum.com", dob: "1975-03-20", role: "STUDENT", loginId: "001234567S", section: "S102", lastActivity: "2025-01-07", totalActivity: "09:00:00" },
+];
